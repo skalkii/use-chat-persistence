@@ -1,6 +1,6 @@
 {
   "name": "@skalkii/use-chat-persistence",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Drop-in client-side persistence for Vercel AI SDK's useChat. SSR-safe, cross-tab synced, with quota-aware IndexedDB fallback. Zero backend required.",
   "keywords": [
     "react",
