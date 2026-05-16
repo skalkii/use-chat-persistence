@@ -2,7 +2,7 @@
 
 import { useChat } from "@ai-sdk/react";
 import { useState } from "react";
-import { usePersistentChat } from "@USER_SCOPE/use-chat-persistence";
+import { usePersistentChat } from "@skalkii/use-chat-persistence";
 
 export default function Page() {
   const [chatId, setChatId] = useState("default-chat");

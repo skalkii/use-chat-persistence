@@ -75,10 +75,8 @@ diff — don't silently raise the limit.
   upstream; CI on Linux is fine. If reproduced, do not work around by editing
   package code — wait for an attw release that fixes fflate streaming.
 
-## Pre-publish placeholders
+## Identity
 
-- `@USER_SCOPE` in `package.json`, README, example, changeset
-- `USER_GITHUB` in `package.json` (homepage / bugs / repository)
-- `[YOUR NAME]` in `LICENSE`
-- `BADGE_URL_HERE` in README (3 TODOs)
-- empty `author` field in `package.json`
+Package is `@skalkii/use-chat-persistence` on the npm `@skalkii` scope.
+Repo: <https://github.com/skalkii/use-chat-persistence>. License copyright is
+held by `skalkii`. Author field is `skalkii <skalkiipwork@gmail.com>`.

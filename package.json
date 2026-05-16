@@ -1,5 +1,5 @@
 {
-  "name": "@USER_SCOPE/use-chat-persistence",
+  "name": "@skalkii/use-chat-persistence",
   "version": "0.1.0",
   "description": "Drop-in client-side persistence for Vercel AI SDK's useChat. SSR-safe, cross-tab synced, with quota-aware IndexedDB fallback. Zero backend required.",
   "keywords": [
@@ -19,16 +19,16 @@
     "llm",
     "chatbot"
   ],
-  "homepage": "https://github.com/USER_GITHUB/use-chat-persistence#readme",
+  "homepage": "https://github.com/skalkii/use-chat-persistence#readme",
   "bugs": {
-    "url": "https://github.com/USER_GITHUB/use-chat-persistence/issues"
+    "url": "https://github.com/skalkii/use-chat-persistence/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/USER_GITHUB/use-chat-persistence.git"
+    "url": "git+https://github.com/skalkii/use-chat-persistence.git"
   },
   "license": "MIT",
-  "author": "",
+  "author": "skalkii <skalkiipwork@gmail.com>",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",

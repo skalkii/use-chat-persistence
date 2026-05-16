@@ -1,9 +1,8 @@
 # use-chat-persistence
 
-<!-- TODO: replace these badge URLs after publishing -->
-[![npm version](BADGE_URL_HERE)](https://www.npmjs.com/package/@USER_SCOPE/use-chat-persistence)
-[![bundle size](BADGE_URL_HERE)](https://bundlephobia.com/package/@USER_SCOPE/use-chat-persistence)
-[![CI](BADGE_URL_HERE)](https://github.com/USER_GITHUB/use-chat-persistence/actions)
+[![npm version](https://img.shields.io/npm/v/@skalkii/use-chat-persistence.svg)](https://www.npmjs.com/package/@skalkii/use-chat-persistence)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@skalkii/use-chat-persistence)](https://bundlephobia.com/package/@skalkii/use-chat-persistence)
+[![CI](https://github.com/skalkii/use-chat-persistence/actions/workflows/ci.yml/badge.svg)](https://github.com/skalkii/use-chat-persistence/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
 > **`useChat` persistence** for the **Vercel AI SDK** — drop-in `localStorage` / `IndexedDB` client-side storage that's **SSR-safe** in **Next.js**, **cross-tab** synced, written in strict **TypeScript**.
@@ -15,7 +14,7 @@ Vercel's `@ai-sdk/react` `useChat` is intentionally stateless. The official answ
 ```tsx
 "use client"
 import { useChat } from "@ai-sdk/react"
-import { usePersistentChat } from "@USER_SCOPE/use-chat-persistence"
+import { usePersistentChat } from "@skalkii/use-chat-persistence"
 
 export default function Chat() {
   const chat = useChat({ id: "support" })
@@ -34,7 +33,7 @@ The naive workaround (`useEffect` + `localStorage`) breaks on Next.js hydration,
 ## Install
 
 ```bash
-npm install @USER_SCOPE/use-chat-persistence
+npm install @skalkii/use-chat-persistence
 ```
 
 Requires `react >= 18` and `@ai-sdk/react >= 2`.
@@ -83,8 +82,8 @@ Requires `react >= 18` and `@ai-sdk/react >= 2`.
 The IndexedDB path is in a subpath export so the default bundle stays tiny:
 
 ```tsx
-import { usePersistentChat } from "@USER_SCOPE/use-chat-persistence"
-import { indexedDBAdapter } from "@USER_SCOPE/use-chat-persistence/adapters/indexed-db"
+import { usePersistentChat } from "@skalkii/use-chat-persistence"
+import { indexedDBAdapter } from "@skalkii/use-chat-persistence/adapters/indexed-db"
 
 usePersistentChat(chat, {
   id: "support",
@@ -105,7 +104,7 @@ Reads happen inside `useSyncExternalStore` so the server snapshot is empty and t
 ## Multi-chat (sidebar) example
 
 ```tsx
-import { listChats, deleteChat } from "@USER_SCOPE/use-chat-persistence"
+import { listChats, deleteChat } from "@skalkii/use-chat-persistence"
 
 const ids = await listChats()           // ["support", "billing", ...]
 await deleteChat("support")
@@ -116,7 +115,7 @@ await deleteChat("support")
 Any object implementing `StorageAdapter` works:
 
 ```ts
-import type { StorageAdapter } from "@USER_SCOPE/use-chat-persistence"
+import type { StorageAdapter } from "@skalkii/use-chat-persistence"
 
 const cookieAdapter: StorageAdapter = {
   get(k)         { return document.cookie.match(`(?:^|; )${k}=([^;]*)`)?.[1] ?? null },

@@ -15,7 +15,7 @@ export function resolveAdapter(storage: StorageOption | undefined): StorageAdapt
       return sessionStorageAdapter();
     case "indexedDB":
       throw new Error(
-        "[use-chat-persistence] To use IndexedDB, import `indexedDBAdapter` from '@USER_SCOPE/use-chat-persistence/adapters/indexed-db' and pass the instance as `storage`.",
+        "[use-chat-persistence] To use IndexedDB, import `indexedDBAdapter` from '@skalkii/use-chat-persistence/adapters/indexed-db' and pass the instance as `storage`.",
       );
     case "memory":
       return sharedMemoryAdapter;

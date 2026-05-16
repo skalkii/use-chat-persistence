@@ -10,12 +10,12 @@ cd ../..
 npm install
 npm run build
 npm pack
-mv USER_SCOPE-use-chat-persistence-*.tgz examples/nextjs-app-router/
+mv skalkii-use-chat-persistence-*.tgz examples/nextjs-app-router/
 
 # 2. Install in this example:
 cd examples/nextjs-app-router
 npm install
-npm install ./USER_SCOPE-use-chat-persistence-*.tgz
+npm install ./skalkii-use-chat-persistence-*.tgz
 
 # 3. Set your OpenAI key:
 export OPENAI_API_KEY=sk-...
