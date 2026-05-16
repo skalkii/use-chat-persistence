@@ -10,6 +10,7 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   treeshake: true,
+  minify: true,
   target: "es2022",
   external: ["react", "react-dom", "@ai-sdk/react", "idb-keyval"],
   outExtension({ format }) {

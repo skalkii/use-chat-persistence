@@ -57,6 +57,17 @@ npx @arethetypeswrong/cli --pack .   # currently broken locally (fflate bug); CI
 npm pack --dry-run
 ```
 
+## Bundle size budget
+
+`scripts/check-size.mjs` enforces:
+
+- `dist/index.mjs` ≤ **3 KB gzip** (currently ~2.5 KB)
+- `dist/adapters/indexed-db.mjs` ≤ **1 KB gzip** (currently ~0.4 KB)
+
+Run via `npm run size`. Wired into `npm run validate` and CI. If a change
+pushes either over, either justify the budget bump in the PR or shrink the
+diff — don't silently raise the limit.
+
 ## Known issues
 
 - **attw 0.18.x crashes locally** on Node 22 + macOS with `Cannot read

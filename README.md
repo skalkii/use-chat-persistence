@@ -29,7 +29,7 @@ export default function Chat() {
 
 `useChat` from `@ai-sdk/react` does not persist messages — a reload starts a fresh chat. The community ask is open (vercel/ai#4845, "Persisting messages as it stands feels full of pitfalls"). Vercel's recipe is server-side persistence. Sometimes you don't have or don't want a backend.
 
-The naive workaround (`useEffect` + `localStorage`) breaks on Next.js hydration, ignores AI SDK v5's `UIMessage.parts` shape, doesn't trim, doesn't sync across tabs, and silently fails on quota errors. This package handles all of that in ~3 KB.
+The naive workaround (`useEffect` + `localStorage`) breaks on Next.js hydration, ignores AI SDK v5's `UIMessage.parts` shape, doesn't trim, doesn't sync across tabs, and silently fails on quota errors. This package handles all of that in **~2.5 KB gzip** for the main entry; the optional IndexedDB adapter adds **~0.4 KB gzip** behind a subpath import.
 
 ## Install
 

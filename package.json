@@ -108,7 +108,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "validate": "npm run typecheck && npm run lint && npm run test && npm run build && npx publint && npx @arethetypeswrong/cli --pack .",
+    "size": "node scripts/check-size.mjs",
+    "validate": "npm run typecheck && npm run lint && npm run test && npm run build && npm run size && npx publint && npx @arethetypeswrong/cli --pack .",
     "prepublishOnly": "npm run validate",
     "release": "changeset publish",
     "changeset": "changeset"
