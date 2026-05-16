@@ -7,3 +7,6 @@ coverage
 .vscode
 .idea
 .turbo
+*.tsbuildinfo
+.next
+*.tgz
